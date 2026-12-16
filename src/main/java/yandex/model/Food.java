@@ -18,6 +18,5 @@ public abstract class Food implements Discountable { //Класс Food — аб�
     public boolean isVegetarian() {
         return isVegetarian;
     }
-    @Override
-    public abstract double getDiscount();
+  
 }
