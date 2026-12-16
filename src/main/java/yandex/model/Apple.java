@@ -13,7 +13,7 @@ public class Apple extends Food { //Наследник  класса Food. Кл�
     }
     @Override
     public double getDiscount() { //Для красных яблок (colour равно "red") скидка должна быть равна 60%:
-        if (colour == Colour.RED) {
+       if (Colour.RED.equals(colour)) {
             return Discount.RED_APPLE; //соответствующий метод возвращает значение 60.
         }
         else return 0; // или значение по умолчанию
